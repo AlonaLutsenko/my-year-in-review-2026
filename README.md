@@ -1,23 +1,61 @@
-# MY YEAR IN REVIEW — Update for Annual Use
+# ЩО ЦЕ БУЛО? — Щорічне опитування
+
+## Оновлення сайту
+
+1. Відкрий `index.html` у своєму GitHub-репозиторії.
+2. Натисни **Add file → Upload files**.
+3. Завантаж новий `index.html`, замінивши старий.
+4. Натисни **Commit changes**.
+5. У вкладці **Actions** дочекайся успішного завершення `pages build and deployment`.
+
+## Про опитувальник
+
+«ЩО ЦЕ БУЛО?» — інтерактивне опитування для підбиття особистих підсумків року.
+
+- 52 пункти, мемні відповіді та питання про різні сфери життя.
+- Колесо життя для оцінювання 12 сфер.
+- Автоматичне визначення одного з 8 класів року з мемною картинкою та описом.
+- Номінації та нагороди.
+- Українська й англійська версії.
+
+Опитувальник не прив'язаний до конкретного календарного року, тому його можна проходити щороку.
+
+## Збереження даних і приватність
+
+Усі відповіді зберігаються локально в браузері на пристрої учасника. Вони не надсилаються на сервер і не збираються автором опитувальника.
+
+Після настання нового календарного року починається окреме заповнення. Дані попередніх років не перезаписуються автоматично.
+
+Можна завантажити резервну копію відповідей у форматі JSON. Рекомендується зберігати її окремо, щоб не втратити результати після очищення даних браузера або зміни пристрою.
+
+---
+
+# WHAT WAS THAT? — Annual Questionnaire
+
+## Website update
 
 1. Open `index.html` in your GitHub repository.
-2. Click the pencil icon (**Edit this file**) or use **Add file → Upload files**.
-3. Upload this `index.html`, replacing the existing file.
+2. Click **Add file → Upload files**.
+3. Upload the new `index.html`, replacing the existing file.
 4. Click **Commit changes**.
-5. Wait for the `pages build and deployment` workflow to complete successfully in the **Actions** tab.
+5. In the **Actions** tab, wait for `pages build and deployment` to complete successfully.
 
-The questionnaire title and content are no longer tied to a specific year. However, answers are stored separately for each calendar year in the participant's browser. When a new year begins, a fresh questionnaire will be available. Answers from the current year (2026) are automatically migrated from the previous version. Backup JSON files include the corresponding year in their filenames.
+## About the questionnaire
 
-All answers are stored locally in the participant's browser on their device. To transfer answers between devices, use the JSON export and import features.
+“What Was That?” is an interactive questionnaire designed to help you reflect on the year.
 
-# MY YEAR IN REVIEW — оновлення для щорічного використання
+- 52 items with humorous answers covering different areas of life.
+- A Wheel of Life to rate 12 life areas.
+- Automatic assignment to one of 8 yearly archetypes, each with a meme image and description.
+- Awards and nominations.
+- Ukrainian and English versions.
 
-1. У репозиторії GitHub відкрий `index.html`.
-2. Натисни олівець **Edit this file** або скористайся **Add file → Upload files**.
-3. Завантаж цей `index.html` із заміною старого.
-4. Натисни **Commit changes**.
-5. Дочекайся успішного `pages build and deployment` у вкладці Actions.
+The questionnaire is not tied to a specific calendar year, so it can be completed every year.
 
-Назва й тексти анкети більше не прив'язані до конкретного року. Водночас локальні відповіді зберігаються окремо за календарними роками: після настання нового року почнеться чисте заповнення. Дані поточного 2026 року переносяться зі старої версії автоматично. Резервні JSON-файли мають рік у назві.
+## Data storage and privacy
 
-Відповіді зберігаються лише у браузері на пристрої учасника. Для перенесення між пристроями використовуйте експорт та імпорт JSON.
+All answers are stored locally in the participant's browser on their device. They are not sent to a server or collected by the questionnaire author.
+
+When a new calendar year begins, a separate questionnaire is started. Previous years' data is not automatically overwritten.
+
+You can download a backup of your answers in JSON format. It is recommended to keep this file separately to avoid losing your results if browser data is cleared or you switch devices.
